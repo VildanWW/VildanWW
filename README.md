@@ -1,6 +1,6 @@
 # Всем привет, меня зовут Vildan 👋
 
-<sub>C++ Software Engineer(студент 3 курса «Математика и компьютерные науки»), специализируюсь на Windows low-level программировании, манипуляции памятью процессов, Reverse Engineering и изучаю архитектуру сетевого взаимодействия.</sub>
+<sub>C++ Software Engineer (студент 3 курса «Математика и компьютерные науки»), специализируюсь на Windows low-level программировании, манипуляции памятью процессов, Reverse Engineering и изучаю архитектуру сетевого взаимодействия.</sub>
 
 <div align="center">
   
@@ -17,16 +17,11 @@
 ---
 * **Reverse Engineering:** анализ бинарного кода, работа с игровыми движками и изучение механизмов анти-читов.
 * **Low-Level:** системное программирование на C++,  работа с памятью процессов и разработка Internal/External инструментов.
-* **Network Programming:** работа с низкоуровневыми сокетами(TCP/IP) и библиотекой `boost.asio`.
+* **Network Programming:** работа с низкоуровневыми сокетами (TCP/IP) и библиотекой `boost.asio`.
 * **Algorithms and Data Structures:** применение эффективных алгоритмов и структур данных для оптимизации производительности кода.
 
 
-Ключевые проекты
----
-* [cs16_external_Aurora](https://github.com/VildanWW/WinAPI-Process-Debugger) — External-инструмент для динамического анализа памяти и автоматизации игрового движка GoldSrc. Работает в изолированном адресном пространстве через системные вызовы WinAPI без инжекции библиотек.
+### Ключевые проекты
 
-  ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![WinAPI](https://img.shields.io/badge/WinAPI-0078D7?style=flat&logo=windows&logoColor=white) ![DirectX](https://img.shields.io/badge/DirectX_11-107C10?style=flat&logo=xbox&logoColor=white) ![Multithreading](https://img.shields.io/badge/Multithreading-808080?style=flat&logo=probot&logoColor=white)
-
-* [cs16_internal_NovaMem_Engine](https://github.com/VildanWW/Low-Level-Process-Memory-Controller-Desktop-GUI) — Внутрипроцессное (Internal) решение для исследования движка GoldSrc, совмещенное с интерактивным открытым учебником. Проект ориентирован на изучение хуков, реверс-инжиниринг структур данных и построение архитектуры низкоуровневого ПО.
-
-  ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![WinAPI](https://img.shields.io/badge/WinAPI-0078D7?style=flat&logo=windows&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL_2-5586A4?style=flat&logo=opengl&logoColor=white) ![Hooks](https://img.shields.io/badge/Hooks-8A2BE2?style=flat&logo=windowsterminal&logoColor=white) ![Multithreading](https://img.shields.io/badge/Multithreading-808080?style=flat&logo=probot&logoColor=white)
+* **[cs16_external_Aurora](https://github.com/VildanWW/WinAPI-Process-Debugger)** — open-source external чит для Counter-Strike 1.6 на C++.
+* **[cs16_internal_NovaMem_Engine](https://github.com/VildanWW/Low-Level-Process-Memory-Controller-Desktop-GUI)** — open-source internal чит и цикл статей по реверс-инжинирингу движка GoldSrc на C++.
