@@ -23,5 +23,4 @@
 
 ### Ключевые проекты
 
-* **[cs16_external_Aurora](https://github.com/VildanWW/WinAPI-Process-Debugger)** — open-source external чит для Counter-Strike 1.6 на C++.
 * **[cs16_internal_NovaMem_Engine](https://github.com/VildanWW/Low-Level-Process-Memory-Controller-Desktop-GUI)** — open-source internal чит и цикл статей по реверс-инжинирингу движка GoldSrc на C++.
